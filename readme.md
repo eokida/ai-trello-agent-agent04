@@ -6,7 +6,7 @@
       src="https://www.zsis.com.br/images/logo.png" 
       width="100px" 
     />
-    <h1>Título do Curso ou Projeto</h1>
+    <h1>AI agent for Trello</h1>
   </p>
 </div>
 <!--END_SECTION:header-->
@@ -17,9 +17,6 @@
   <tr>
     <td>
         <p align="center">Expert</p>
-        <a href="https://github.com/felipeAguiarCode">
-        <img src="https://avatars0.githubusercontent.com/u/37452836?v=3&s=115" alt="@felipeAguiarCode"><br>
-      </a>
     </td>
     <td colspan="3">
     <p>🎉 16y+ em sistemas vendas em JAVA e Angular.
